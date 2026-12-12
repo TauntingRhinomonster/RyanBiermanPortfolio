@@ -1,89 +1,79 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Ryan Bierman's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+
+# Ryan Bierman
+Computer Science student pursuing a minor in AI Engineering.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:ryanlbierman03@gmail.com">ryanlbierman03@gmail.com</a> | (480) 364-4600 | <a href="https://www.linkedin.com/in/ryan-bierman-08323b361">LinkedIn</a> | <a href="https://github.com/TauntingRhinomonster">GitHub</a>
 </div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected Graduation: 2028`
+__Brigham Young University-Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+Bachelor of Science in Computer Science, Minor in AI Engineering
 
-- Sizar
+- GPA: 3.992
+- Relevant Coursework: Dynamic Web Fundamentals, Programming with Data Structures, Applied Programming
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Technical Skills
 
-- Fellow
+- Programming Languages: JavaScript, TypeScript, Python, Java, C++, SQL
+- Web Technologies: HTML, CSS, React, Astro, Bootstrap
+- Developer Tools: Git, GitHub
 
+## Projects
 
+### Artillery Physics Web Application
 
-## Awards
+- Developed a web application centered on artillery physics and projectile motion.
+- Applied programming and mathematical concepts to model physics-based interactions.
 
-`2012`
-President, *Royal Society*, London, UK
+### Guitar Tabs Application
 
-Associate, *French Academy of Science*, Paris, France
+- Developed an application focused on displaying and working with guitar tablature.
+- Applied software development concepts to organize and present music-related information.
 
+### Social Media Analytics Application
 
+- Created an application focused on analyzing and presenting social media data.
+- Applied programming and data organization concepts to support the analysis of information.
 
-## Publications
+### BYU-Idaho Graduation Planner
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+- Developed an application focused on helping students organize and plan their academic coursework.
+- Applied programming and problem-solving skills to address student course-planning needs.
 
-### Journals
+Project repositories available through GitHub.
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+## Professional Experience
 
-`1669`
-Lectiones opticæ.
+`Apr 2026 - Jul 2026`
+__Programming Tutor__, Brigham Young University-Idaho, Rexburg, ID
 
-etc. etc. etc.
+- Guided students through programming challenges, helping them develop solutions through structured problem-solving.
+- Explained programming concepts and debugging techniques to strengthen students' understanding of software development.
+- Assisted students in improving their coding skills and developing confidence in solving technical problems.
 
-### Patents
+`Apr 2025 - Present`
+__Custodian__, Brigham Young University-Idaho, Rexburg, ID
 
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+- Led a team in completing daily cleaning and maintenance assignments while maintaining quality standards.
+- Coordinated team responsibilities, tracked inventory, and organized tasks to support efficient operations.
 
+`Jan 2025 - Mar 2025`
+__Line Cook, Cashier & Host__, Barros Pizza, Goodyear, AZ
 
-## Occupation
+- Collaborated with team members in a fast-paced environment, maintained quality standards, and assisted in training new employees.
 
-`1600`
-__Royal Mint__, London
+## Volunteer Experience
 
-- Warden
-- Minted coins
+`2023 - 2024`
+__Full-Time Volunteer Representative__, The Church of Jesus Christ of Latter-day Saints, South Carolina & Georgia
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- Mentored fellow volunteers in effective teaching, communication, and interpersonal skills.
+- Coordinated appointments and outreach activities through phone calls, text messages, and in-person visits while maintaining a 54-hour weekly service schedule.
